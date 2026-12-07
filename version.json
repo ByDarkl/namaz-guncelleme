@@ -1,6 +1,9 @@
 {
-  "version": 19,
+  "version": 20,
   "zip": "https://bydarkl.github.io/namaz-guncelleme/www.zip",
-  "notes": "Her yayinda version degerini artirin ve www.zip ile birlikte yukleyin."
+  "size": 7930892,
+  "sig": "ZJEIu2zFSJMAGoySCJWunc/okb9zNw8NPXWZLhS5gHixc9/ytNpfNz6Mo8Yt/d6gMsNz7Nt9LiijjtJywc64yjessJTc3WaA2mZOkeOLOFkYuhxmObMILMLPaqibVIqSuORTwhuPtiWUMm7Uj909/010tQ/S1KozaKGzX1ETe9hMNr8O6a4CYcRGXezITtqBO7k/5Cc+EMQj9M8KtMnB34AhSi4rA2h/IjCDbIVWRZqV5HNDJP96g1emotAeB/tPfF0vlLqqFKNZkzWK7MgBEEf9HDhIAvX+QG7DaE3MojBPyiLmhMguaEzWnb44o2UQg0sUJYvhLjx7YZihq6WTGQ==",
+  "apkCode": 20,
+  "apkName": "1.15.0",
+  "apkUrl": "https://bydarkl.github.io/namaz-guncelleme/namaz-ve-islam-rehberi.apk"
 }
-
